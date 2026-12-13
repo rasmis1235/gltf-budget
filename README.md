@@ -1,5 +1,10 @@
 # gltf-budget
 
+[![npm](https://img.shields.io/npm/v/gltf-budget.svg)](https://www.npmjs.com/package/gltf-budget)
+[![CI](https://github.com/rasmis1235/gltf-budget/actions/workflows/ci.yml/badge.svg)](https://github.com/rasmis1235/gltf-budget/actions/workflows/ci.yml)
+[![license](https://img.shields.io/npm/l/gltf-budget.svg)](LICENSE)
+![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
+
 Fail the build when a 3D asset is too heavy.
 
 `gltf-budget` reads `.glb` and `.gltf` files and checks them against a performance budget: triangles, draw calls, materials, texture size, estimated texture memory, file size, joints, morph targets and more. It ships presets for web, mobile, standalone VR, PC/console and Roblox, a CI-friendly CLI with exit codes and JSON output, and a small library API.
@@ -181,6 +186,10 @@ inspect(gltfText, { resolveUri: (uri) => myFiles.get(uri) });
 - **Draw calls:** an estimate. Engines may batch or split differently (static batching, multi-pass materials, shadows), but primitives x mesh nodes is the number artists can control.
 - **Texture memory:** width x height x 4 bytes (RGBA8) x 4/3 for mipmaps. KTX2/Basis textures are assumed to transcode to a 1 byte/pixel block format. Texture sizes are read from file headers only.
 - **Scene:** the default scene (`scene`, else the first scene, else all root nodes).
+
+## Contributing
+
+Bug reports and preset suggestions are welcome: [open an issue](https://github.com/rasmis1235/gltf-budget/issues). If a file is measured wrong, attach it (or a stripped-down copy) and the numbers you expected.
 
 ## License
 

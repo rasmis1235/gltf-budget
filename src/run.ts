@@ -5,7 +5,7 @@ import { checkBudget, presets, resolveBudget, type Budget, type BudgetResult } f
 import { formatResult } from "./format.js";
 import { DEFAULT_CONFIG_FILE, findAssets, inspectFile, loadConfig } from "./node.js";
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 export interface Io {
   stdout: (text: string) => void;

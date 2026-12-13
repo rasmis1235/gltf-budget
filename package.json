@@ -1,6 +1,6 @@
 {
   "name": "gltf-budget",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Check glTF/GLB 3D assets against performance budgets (triangles, draw calls, materials, texture size and memory) with presets for web, mobile, VR and Roblox. Zero dependencies, CI-friendly CLI.",
   "keywords": [
     "gltf",
